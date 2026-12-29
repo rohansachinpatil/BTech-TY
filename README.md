@@ -10,3 +10,7 @@ Yeh project static HTML, CSS aur JavaScript website hai. Website ka entry point 
 4. Deploy chuno. Is static site ko package install ya build step ki zarurat nahi.
 
 Nayi commits GitHub par push hone ke baad Vercel project configured hone par redeploy karega.
+
+## Live Demo
+
+[Open the live application](https://edu-five-xi.vercel.app)
